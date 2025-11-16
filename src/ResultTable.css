@@ -1,0 +1,27 @@
+.title {
+    background-color: transparent;
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+table {
+    width: 100%;
+    background-color: black;
+}
+table thead tr {
+    background-color: #485c79;
+    color: white;
+    font-size: larger;
+    font-weight: bolder;
+}
+table tbody tr:nth-child(odd) {
+    background-color: #25282a;
+}
+table tbody tr:nth-child(even) {
+    background-color: #2e3234;
+}
+table tfoot tr,table tbody tr.summary {
+    background-color: #2b5653;
+    font-weight: bold;
+}
