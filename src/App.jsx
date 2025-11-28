@@ -1,30 +1,20 @@
 import { useState } from 'react'
-import ResultTable from './ResultTable.jsx';
-import StandardDeviation from './StandardDeviation.jsx';
+import Counter from './lr6/Counter/Counter'
 import './App.css'
-import ResultCard from './ResultCard.jsx';
+import GithubRepository from './lr6/GitHubRepository/GithubRepository'
+import ScrollPositionTest from './lr6/ScrollPositionTest/ScrollPositionTest'
 
 function App() {
-  const data = [
-        { name: "Степанченко Артем", result: 92, group:"224" },
-        { name: "Шигимага Олександр", result: 78, group:"224" },
-        { name: "Гавриленко Віталій", result: 65, group:"224" },
-        { name: "Коваленко Станіслав", result: 95, group:"224" }
-    ];
-  const numbers = [5, 6, 9, 10, 12, 5];
+  
   return (
     <div>
-      <div className='card'>
-        <ResultTable props={data}/>
-      </div>
-      <div className='card'>
-        <StandardDeviation numbers={numbers}/>
-      </div>
-      {data.map((student)=>(
-        <div className='card'>
-          <ResultCard student={student}/>
-        </div>
-      ))}
+      <h1>Лічильники</h1>
+      <Counter></Counter>
+      <Counter step={5}></Counter>
+      <h1>Репозиторії GitHub</h1>
+      <GithubRepository></GithubRepository>
+      <h1>Хук useScrollPosition()</h1>
+      <ScrollPositionTest></ScrollPositionTest>
     </div>
   )
 }
